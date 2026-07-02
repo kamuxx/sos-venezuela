@@ -1,0 +1,539 @@
+[
+  {
+    "name": "Centro de Acopio El Llanito",
+    "organization": "Gobierno del Estado Miranda",
+    "status": "urgent",
+    "state": "Miranda",
+    "municipality": "Sucre",
+    "address": "Av. Principal de El Llanito, Petare 1073, Edo. Miranda",
+    "latitude": "10.4763",
+    "longitude": "-66.8189",
+    "phone": "+58 412-555-0101",
+    "email": "acopio.elllanito@gmail.com",
+    "hours": "Lun-Dom 6:00-22:00",
+    "donationInstructions": "Entregar en el módulo de recepción. Se aceptan alimentos no perecederos, agua embotellada, medicamentos sin receta, pañales, ropa en buen estado. Horario de recepción hasta las 21:00.",
+    "itemsNeeded": [
+      {
+        "name": "Agua embotellada",
+        "priority": 1
+      },
+      {
+        "name": "Alimentos no perecederos",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos básicos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales desechables",
+        "priority": 4
+      },
+      {
+        "name": "Ropa en buen estado",
+        "priority": 5
+      },
+      {
+        "name": "Frazadas",
+        "priority": 6
+      },
+      {
+        "name": "Carpas",
+        "priority": 7
+      },
+      {
+        "name": "Linternas",
+        "priority": 8
+      }
+    ],
+    "uuid": "4a138f5b-3299-4593-a636-b65e048fec11"
+  },
+  {
+    "name": "Centro de Acopio Los Teques",
+    "organization": "Alcaldía de Guaicaipuro",
+    "status": "urgent",
+    "state": "Miranda",
+    "municipality": "Guaicaipuro",
+    "address": "Plaza Bolívar de Los Teques, Av. Bermúdez, Los Teques 1201",
+    "latitude": "10.3445",
+    "longitude": "-67.0413",
+    "phone": "+58 426-555-0202",
+    "email": "acopio.losteques@alcaldiaguaicaipuro.gob.ve",
+    "hours": "Lun-Dom 8:00-20:00",
+    "donationInstructions": "Centro habilitado en la Plaza Bolívar. Estacionamiento disponible. Se reciben donaciones en efectivo y en especie. Prioridad: agua, alimentos, medicamentos.",
+    "itemsNeeded": [
+      {
+        "name": "Agua potable",
+        "priority": 1
+      },
+      {
+        "name": "Comida enlatada",
+        "priority": 2
+      },
+      {
+        "name": "Vendas y gasas",
+        "priority": 3
+      },
+      {
+        "name": "Analgésicos",
+        "priority": 4
+      },
+      {
+        "name": "Colchonetas",
+        "priority": 5
+      },
+      {
+        "name": "Jabón y cloro",
+        "priority": 6
+      }
+    ],
+    "uuid": "559b4520-ef99-4ee1-8ee2-c2265154ad6a"
+  },
+  {
+    "name": "Centro de Acopio Parque del Este",
+    "organization": "Gobierno del Distrito Capital",
+    "status": "active",
+    "state": "Distrito Capital",
+    "municipality": "Libertador",
+    "address": "Parque Generalísimo Francisco de Miranda, Av. Francisco de Miranda, Caracas 1060",
+    "latitude": "10.4983",
+    "longitude": "-66.8497",
+    "phone": "+58 414-555-0303",
+    "email": "acopio.parquedeleste@gmail.com",
+    "hours": "Lun-Sáb 7:00-19:00, Dom 8:00-14:00",
+    "donationInstructions": "Módulo verde frente a la entrada principal del parque. Estacionamiento gratuito para donantes. Se recomienda llegar antes de las 18:00.",
+    "itemsNeeded": [
+      {
+        "name": "Agua en botellones",
+        "priority": 1
+      },
+      {
+        "name": "Leche en polvo",
+        "priority": 2
+      },
+      {
+        "name": "Antibióticos básicos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales para adultos",
+        "priority": 4
+      },
+      {
+        "name": "Sábanas y cobijas",
+        "priority": 5
+      },
+      {
+        "name": "Kit de higiene personal",
+        "priority": 6
+      },
+      {
+        "name": "Velas y fósforos",
+        "priority": 7
+      }
+    ],
+    "uuid": "016f8391-3c05-418e-9220-a50789358766"
+  },
+  {
+    "name": "Centro de Acopio Valencia Centro",
+    "organization": "Gobernación de Carabobo",
+    "status": "active",
+    "state": "Carabobo",
+    "municipality": "Valencia",
+    "address": "Av. Bolívar Norte, Edif. Gobernación, Valencia 2001",
+    "latitude": "10.1823",
+    "longitude": "-68.0033",
+    "phone": "+58 424-555-0404",
+    "email": "acopio.valencia@carabobo.gob.ve",
+    "hours": "Lun-Vie 8:00-18:00, Sáb 8:00-14:00",
+    "donationInstructions": "Entrada por el estacionamiento sur. Registro de donante obligatorio. Se aceptan transferencias bancarias y donaciones en especie.",
+    "itemsNeeded": [
+      {
+        "name": "Alimentos no perecederos",
+        "priority": 1
+      },
+      {
+        "name": "Agua embotellada",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 3
+      },
+      {
+        "name": "Ropa",
+        "priority": 4
+      },
+      {
+        "name": "Frazadas",
+        "priority": 5
+      }
+    ],
+    "uuid": "7d73e5ea-ac3b-48d5-aa69-05e810bc8fa0"
+  },
+  {
+    "name": "Centro de Acopio Maracaibo Norte",
+    "organization": "Gobernación del Zulia",
+    "status": "urgent",
+    "state": "Zulia",
+    "municipality": "Maracaibo",
+    "address": "Av. 16 de Septiembre, Edif. Gobernación, Maracaibo 4001",
+    "latitude": "10.6460",
+    "longitude": "-71.6310",
+    "phone": "+58 412-555-0505",
+    "email": "acopio.maracaibo@zulia.gob.ve",
+    "hours": "Lun-Dom 6:00-22:00",
+    "donationInstructions": "Centro habilitado 24/7 para recepción de donaciones. Acceso vehicular por la Av. 16 de Septiembre. Voluntarios necesitados urgentemente.",
+    "itemsNeeded": [
+      {
+        "name": "Agua embotellada",
+        "priority": 1
+      },
+      {
+        "name": "Comida preparada",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos de emergencia",
+        "priority": 3
+      },
+      {
+        "name": "Gasas, vendas, alcohol",
+        "priority": 4
+      },
+      {
+        "name": "Pañales",
+        "priority": 5
+      },
+      {
+        "name": "Cobijas térmicas",
+        "priority": 6
+      },
+      {
+        "name": "Linternas y pilas",
+        "priority": 7
+      },
+      {
+        "name": "Carrozas de campaña",
+        "priority": 8
+      },
+      {
+        "name": "Comida para bebés",
+        "priority": 9
+      },
+      {
+        "name": "Leche en polvo",
+        "priority": 10
+      }
+    ],
+    "uuid": "5c1144ac-d37f-43fd-af78-a23df3240fae"
+  },
+  {
+    "name": "Centro de Acopio Maracay Sur",
+    "organization": "Gobernación de Aragua",
+    "status": "active",
+    "state": "Aragua",
+    "municipality": "Girardot",
+    "address": "Av. Las Delicias, Estacionamiento Sur del Estadio, Maracay 2103",
+    "latitude": "10.2540",
+    "longitude": "-67.5990",
+    "phone": "+58 414-555-0606",
+    "email": "acopio.maracay@aragua.gob.ve",
+    "hours": "Lun-Sáb 7:00-19:00",
+    "donationInstructions": "Entrada por el portón #3 del estadio. Se solicita a los donantes clasificar los artículos (alimentos por un lado, ropa por otro) antes de entregarlos.",
+    "itemsNeeded": [
+      {
+        "name": "Arroz y pasta",
+        "priority": 1
+      },
+      {
+        "name": "Agua",
+        "priority": 2
+      },
+      {
+        "name": "Aceite de cocina",
+        "priority": 3
+      },
+      {
+        "name": "Medicamentos pediátricos",
+        "priority": 4
+      },
+      {
+        "name": "Pañales",
+        "priority": 5
+      },
+      {
+        "name": "Ropa infantil",
+        "priority": 6
+      }
+    ],
+    "uuid": "4367d087-7289-483d-b641-0ae0cd3e2229"
+  },
+  {
+    "name": "Centro de Acopio Barquisimeto",
+    "organization": "Gobernación de Lara",
+    "status": "closed",
+    "state": "Lara",
+    "municipality": "Iribarren",
+    "address": "Carrera 19 entre Calles 26 y 27, Barquisimeto 3001",
+    "latitude": "10.0725",
+    "longitude": "-69.3230",
+    "phone": "+58 251-555-0707",
+    "email": "acopio.barquisimeto@lara.gob.ve",
+    "hours": "Cerrado — no recibe donaciones",
+    "donationInstructions": "Este centro ha cerrado operaciones. Por favor diríjase al centro de acopio más cercano.",
+    "itemsNeeded": [
+      {
+        "name": "Agua",
+        "priority": 1
+      },
+      {
+        "name": "Alimentos",
+        "priority": 2
+      }
+    ],
+    "uuid": "3f2d2d2c-cde7-4489-94a5-ea36e0efa470"
+  },
+  {
+    "name": "Centro de Acopio Mérida",
+    "organization": "Gobernación de Mérida",
+    "status": "active",
+    "state": "Mérida",
+    "municipality": "Libertador",
+    "address": "Av. 16 de Septiembre, Edif. Gobernación, Mérida 5101",
+    "latitude": "8.5986",
+    "longitude": "-71.1442",
+    "phone": "+58 412-555-0808",
+    "email": "acopio.merida@merida.gob.ve",
+    "hours": "Lun-Dom 8:00-20:00",
+    "donationInstructions": "Centro habilitado en la planta baja de la Gobernación. Estacionamiento para donantes. Se agradece donar en horas de la mañana para mejor organización.",
+    "itemsNeeded": [
+      {
+        "name": "Frazadas y abrigos",
+        "priority": 1
+      },
+      {
+        "name": "Alimentos enlatados",
+        "priority": 2
+      },
+      {
+        "name": "Agua",
+        "priority": 3
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 4
+      },
+      {
+        "name": "Kit de aseo",
+        "priority": 5
+      },
+      {
+        "name": "Pañales",
+        "priority": 6
+      },
+      {
+        "name": "Ropa de abrigo",
+        "priority": 7
+      }
+    ],
+    "uuid": "52e82c4c-2bb3-48f9-ac25-3cb899fd4e85"
+  },
+  {
+    "name": "Centro de Acopio Ciudad Bolívar",
+    "organization": "Gobernación de Bolívar",
+    "status": "active",
+    "state": "Bolívar",
+    "municipality": "Heres",
+    "address": "Av. Andrés Eloy Blanco, Edif. Administrativo, Ciudad Bolívar 8001",
+    "latitude": "8.1245",
+    "longitude": "-63.5500",
+    "phone": "+58 412-555-0909",
+    "email": "acopio.ciudadbolivar@bolivar.gob.ve",
+    "hours": "Lun-Vie 8:00-17:00, Sáb 8:00-12:00",
+    "donationInstructions": "Recepción en el sótano del edificio administrativo. Se recomienda usar mascarilla por polvo de escombros en la zona.",
+    "itemsNeeded": [
+      {
+        "name": "Agua embotellada",
+        "priority": 1
+      },
+      {
+        "name": "Harina de maíz",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales",
+        "priority": 4
+      },
+      {
+        "name": "Cobijas",
+        "priority": 5
+      }
+    ],
+    "uuid": "17c92d99-0464-47ac-ab72-3bc075b24d83"
+  },
+  {
+    "name": "Centro de Acopio Barcelona",
+    "organization": "Gobernación de Anzoátegui",
+    "status": "urgent",
+    "state": "Anzoátegui",
+    "municipality": "Simón Bolívar",
+    "address": "Av. Intercomunal Barcelona-Puerto La Cruz, CC Plaza Mayor, Barcelona 6001",
+    "latitude": "10.1362",
+    "longitude": "-64.6932",
+    "phone": "+58 426-555-1010",
+    "email": "acopio.barcelona@anzoategui.gob.ve",
+    "hours": "Lun-Dom 6:00-21:00",
+    "donationInstructions": "Centro de acopio principal de la zona oriental. Capacidad ampliada. Se necesitan voluntarios para clasificación. Donaciones en efectivo vía transferencia bancaria también aceptadas.",
+    "itemsNeeded": [
+      {
+        "name": "Agua",
+        "priority": 1
+      },
+      {
+        "name": "Alimentos no perecederos",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales desechables",
+        "priority": 4
+      },
+      {
+        "name": "Leche en polvo",
+        "priority": 5
+      },
+      {
+        "name": "Frazadas",
+        "priority": 6
+      },
+      {
+        "name": "Carrozas",
+        "priority": 7
+      },
+      {
+        "name": "Linternas",
+        "priority": 8
+      },
+      {
+        "name": "Sueros orales",
+        "priority": 9
+      }
+    ],
+    "uuid": "c063cfa0-b07e-40e1-97a6-8dce636c4d62"
+  },
+  {
+    "name": "Centro de Acopio Cumaná",
+    "organization": "Gobernación de Sucre",
+    "status": "active",
+    "state": "Sucre",
+    "municipality": "Sucre",
+    "address": "Av. Universidad, Edif. Gobernación, Cumaná 6101",
+    "latitude": "10.4545",
+    "longitude": "-64.1820",
+    "phone": "+58 414-555-1111",
+    "email": "acopio.cumana@sucre.gob.ve",
+    "hours": "Lun-Dom 8:00-18:00",
+    "donationInstructions": "Centro abierto en la Gobernación. Recibimos donaciones de alimentos no perecederos, agua embotellada, productos de limpieza e higiene personal, pañales y ropa.",
+    "itemsNeeded": [
+      {
+        "name": "Agua potable",
+        "priority": 1
+      },
+      {
+        "name": "Comida enlatada",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales",
+        "priority": 4
+      },
+      {
+        "name": "Productos de limpieza",
+        "priority": 5
+      },
+      {
+        "name": "Ropa",
+        "priority": 6
+      }
+    ],
+    "uuid": "520f7862-27d4-4430-9427-53fd8faade4f"
+  },
+  {
+    "name": "Centro de Acopio San Cristóbal",
+    "organization": "Gobernación de Táchira",
+    "status": "closed",
+    "state": "Táchira",
+    "municipality": "San Cristóbal",
+    "address": "Av. Carabobo, Edif. Gobernación, San Cristóbal 5001",
+    "latitude": "7.7680",
+    "longitude": "-72.2260",
+    "phone": "+58 412-555-1212",
+    "email": "acopio.sancristobal@tachira.gob.ve",
+    "hours": "Cerrado temporalmente por capacidad colmada",
+    "donationInstructions": "Centro temporalmente cerrado. Las donaciones están siendo redirigidas al centro de acopio de Mérida o Barcelona.",
+    "itemsNeeded": [
+      {
+        "name": "Agua",
+        "priority": 1
+      }
+    ],
+    "uuid": "b73362aa-1166-4dca-a17e-7ac7141c069c"
+  },
+  {
+    "name": "Centro de Acopio Maturín",
+    "organization": "Gobernación de Monagas",
+    "status": "active",
+    "state": "Monagas",
+    "municipality": "Maturín",
+    "address": "Av. Principal de Maturín, Edif. Gobernación, Maturín 6201",
+    "latitude": "9.7460",
+    "longitude": "-63.1789",
+    "phone": "+58 416-555-1313",
+    "email": "acopio.maturin@monagas.gob.ve",
+    "hours": "Lun-Sáb 7:00-19:00",
+    "donationInstructions": "Centro de acopio habilitado en el estacionamiento de la Gobernación. Se reciben donaciones en especie. Punto de hidratación para voluntarios disponible.",
+    "itemsNeeded": [
+      {
+        "name": "Agua",
+        "priority": 1
+      },
+      {
+        "name": "Alimentos",
+        "priority": 2
+      },
+      {
+        "name": "Medicamentos",
+        "priority": 3
+      },
+      {
+        "name": "Pañales",
+        "priority": 4
+      },
+      {
+        "name": "Ropa",
+        "priority": 5
+      },
+      {
+        "name": "Cobijas",
+        "priority": 6
+      },
+      {
+        "name": "Kit de higiene",
+        "priority": 7
+      }
+    ],
+    "uuid": "a1ac0cff-2429-44ff-a4b3-36e7cdf45cbb"
+  }
+]

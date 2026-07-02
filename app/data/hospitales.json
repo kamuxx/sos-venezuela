@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Hospital Dr. Domingo Luciani",
+    "type": "Hospital General",
+    "address": "Av. Principal de El Llanito, Petare 1073",
+    "latitude": "10.4763",
+    "longitude": "-66.8189",
+    "state": "Miranda",
+    "municipality": "Sucre",
+    "id": "eecc04ae4f77"
+  },
+  {
+    "name": "Hospital Pérez de León",
+    "type": "Hospital Pediátrico",
+    "address": "Av. San Martín, Parroquia San Juan, Caracas",
+    "latitude": "10.5030",
+    "longitude": "-66.9180",
+    "state": "Distrito Capital",
+    "municipality": "Libertador",
+    "id": "02200f2a48a0"
+  },
+  {
+    "name": "Hospital Universitario de Caracas",
+    "type": "Hospital Universitario",
+    "address": "Av. Panteón, Parroquia San José, Caracas 1010",
+    "latitude": "10.5090",
+    "longitude": "-66.9090",
+    "state": "Distrito Capital",
+    "municipality": "Libertador",
+    "id": "954d228c75d8"
+  },
+  {
+    "name": "Hospital Militar Dr. Carlos Arvelo",
+    "type": "Hospital Militar",
+    "address": "Av. La Salle, Los Caobos, Caracas 1050",
+    "latitude": "10.4990",
+    "longitude": "-66.8870",
+    "state": "Distrito Capital",
+    "municipality": "Libertador",
+    "id": "bbb7fba6e7ce"
+  },
+  {
+    "name": "Hospital de Clínicas Caracas",
+    "type": "Clínica Privada",
+    "address": "Av. Panteón, San Bernardino, Caracas 1011",
+    "latitude": "10.5130",
+    "longitude": "-66.8970",
+    "state": "Distrito Capital",
+    "municipality": "Libertador",
+    "id": "29a34a68e911"
+  },
+  {
+    "name": "Hospital Metropolitano de Valencia",
+    "type": "Hospital General",
+    "address": "Av. Bolívar Norte, Valencia 2001",
+    "latitude": "10.1823",
+    "longitude": "-68.0033",
+    "state": "Carabobo",
+    "municipality": "Valencia",
+    "id": "62d975f8cf7a"
+  },
+  {
+    "name": "Hospital Universitario Dr. Ángel Larralde",
+    "type": "Hospital Universitario",
+    "address": "Urb. La Viña, Valencia 2005",
+    "latitude": "10.1760",
+    "longitude": "-68.0180",
+    "state": "Carabobo",
+    "municipality": "Valencia",
+    "id": "bdccc944f44b"
+  },
+  {
+    "name": "Ambulatorio La Isabelica",
+    "type": "Ambulatorio",
+    "address": "Sector La Isabelica, Valencia",
+    "latitude": "10.1590",
+    "longitude": "-68.0130",
+    "state": "Carabobo",
+    "municipality": "Valencia",
+    "id": "bdd9cb29378f"
+  },
+  {
+    "name": "Hospital Dr. Adolfo Prince Lina",
+    "type": "Hospital General",
+    "address": "Av. 51, Puerto Cabello 2050",
+    "latitude": "10.4742",
+    "longitude": "-68.0154",
+    "state": "Carabobo",
+    "municipality": "Puerto Cabello",
+    "id": "c4bafaa2fa93"
+  },
+  {
+    "name": "Hospital General del Sur Dr. Pedro Iturbe",
+    "type": "Hospital General",
+    "address": "Av. Universidad, Zona Industrial, Maracaibo 4002",
+    "latitude": "10.6317",
+    "longitude": "-71.6407",
+    "state": "Zulia",
+    "municipality": "Maracaibo",
+    "id": "9d85698355e1"
+  },
+  {
+    "name": "Hospital Universitario de Maracaibo",
+    "type": "Hospital Universitario",
+    "address": "Av. 16 de Septiembre, Maracaibo 4001",
+    "latitude": "10.6460",
+    "longitude": "-71.6310",
+    "state": "Zulia",
+    "municipality": "Maracaibo",
+    "id": "a3f555d8e958"
+  },
+  {
+    "name": "Centro Clínico de Maracaibo",
+    "type": "Clínica Privada",
+    "address": "Av. 4 frente a la Plazoleta, Maracaibo",
+    "latitude": "10.6490",
+    "longitude": "-71.6420",
+    "state": "Zulia",
+    "municipality": "Maracaibo",
+    "id": "01455002fa1c"
+  },
+  {
+    "name": "Hospital Dr. Adolfo D'Empaire",
+    "type": "Hospital General",
+    "address": "Calle 96, Cabimas 4013",
+    "latitude": "10.3983",
+    "longitude": "-71.4478",
+    "state": "Zulia",
+    "municipality": "Cabimas",
+    "id": "5bdc05742893"
+  },
+  {
+    "name": "Hospital Central de Maracay",
+    "type": "Hospital General",
+    "address": "Av. Bermúdez, Maracay 2101",
+    "latitude": "10.2442",
+    "longitude": "-67.5915",
+    "state": "Aragua",
+    "municipality": "Girardot",
+    "id": "0293d61791b6"
+  },
+  {
+    "name": "Hospital Oncológico de Maracay",
+    "type": "Hospital Oncológico",
+    "address": "Urb. La Arboleda, Maracay",
+    "latitude": "10.2470",
+    "longitude": "-67.5850",
+    "state": "Aragua",
+    "municipality": "Girardot",
+    "id": "e27d48fcc21b"
+  },
+  {
+    "name": "Hospital Dr. José M. Vargas",
+    "type": "Hospital General",
+    "address": "Av. Las Delicias, Maracay 2103",
+    "latitude": "10.2540",
+    "longitude": "-67.5990",
+    "state": "Aragua",
+    "municipality": "Girardot",
+    "id": "08ada139d750"
+  },
+  {
+    "name": "Hospital Central Universitario Dr. Antonio María Pineda",
+    "type": "Hospital Universitario",
+    "address": "Av. Libertador, Barquisimeto 3001",
+    "latitude": "10.0664",
+    "longitude": "-69.3237",
+    "state": "Lara",
+    "municipality": "Iribarren",
+    "id": "4d5c8445309f"
+  },
+  {
+    "name": "Hospital Pediátrico Dr. Agustín Zubillaga",
+    "type": "Hospital Pediátrico",
+    "address": "Carrera 19, Barquisimeto 3002",
+    "latitude": "10.0630",
+    "longitude": "-69.3280",
+    "state": "Lara",
+    "municipality": "Iribarren",
+    "id": "e9cfc3601650"
+  },
+  {
+    "name": "Hospital Universitario de Los Andes",
+    "type": "Hospital Universitario",
+    "address": "Av. 16 de Septiembre, Mérida 5101",
+    "latitude": "8.5986",
+    "longitude": "-71.1442",
+    "state": "Mérida",
+    "municipality": "Libertador",
+    "id": "167b0f92eb80"
+  },
+  {
+    "name": "Clínica de Mérida",
+    "type": "Clínica Privada",
+    "address": "Av. 5, Campo Elías, Mérida",
+    "latitude": "8.5890",
+    "longitude": "-71.1550",
+    "state": "Mérida",
+    "municipality": "Libertador",
+    "id": "3bd9d54d2f8f"
+  },
+  {
+    "name": "Hospital Universitario Dr. Manuel Núñez Tovar",
+    "type": "Hospital Universitario",
+    "address": "Av. Principal de Maturín, Maturín 6201",
+    "latitude": "9.7460",
+    "longitude": "-63.1789",
+    "state": "Monagas",
+    "municipality": "Maturín",
+    "id": "3faf77ed5cbe"
+  },
+  {
+    "name": "Hospital Dr. José María Benítez",
+    "type": "Hospital General",
+    "address": "Calle Sucre, La Victoria 2121",
+    "latitude": "10.2277",
+    "longitude": "-67.3321",
+    "state": "Aragua",
+    "municipality": "José Félix Ribas",
+    "id": "bf6b0859e172"
+  },
+  {
+    "name": "Hospital Luis Razetti",
+    "type": "Hospital General",
+    "address": "Calle Carabobo, Barcelona 6001",
+    "latitude": "10.1356",
+    "longitude": "-64.6773",
+    "state": "Anzoátegui",
+    "municipality": "Simón Bolívar",
+    "id": "01fefd4e0d1b"
+  },
+  {
+    "name": "Hospital Dr. Felipe Guevara Rojas",
+    "type": "Hospital General",
+    "address": "Av. Bolívar, El Tigre 6050",
+    "latitude": "8.8883",
+    "longitude": "-64.2520",
+    "state": "Anzoátegui",
+    "municipality": "Simón Rodríguez",
+    "id": "1a42fbf8bc2b"
+  },
+  {
+    "name": "Clínica Los Arcos",
+    "type": "Clínica Privada",
+    "address": "Av. Principal de Lechería, Lechería 6016",
+    "latitude": "10.1910",
+    "longitude": "-64.6950",
+    "state": "Anzoátegui",
+    "municipality": "Diego Bautista Urbaneja",
+    "id": "33642e0b6871"
+  },
+  {
+    "name": "Hospital Central de San Cristóbal",
+    "type": "Hospital General",
+    "address": "Av. 1, San Cristóbal 5001",
+    "latitude": "7.7690",
+    "longitude": "-72.2340",
+    "state": "Táchira",
+    "municipality": "San Cristóbal",
+    "id": "27f27e27f657"
+  },
+  {
+    "name": "Hospital Dr. Patrocinio Peñuela Ruíz",
+    "type": "Hospital General",
+    "address": "Av. Las Américas, San Juan de los Morros 2301",
+    "latitude": "9.9120",
+    "longitude": "-67.3582",
+    "state": "Guárico",
+    "municipality": "Juan Germán Roscio",
+    "id": "02a6c0b58959"
+  },
+  {
+    "name": "Hospital Dr. Rafael Calles Sierra",
+    "type": "Hospital General",
+    "address": "Calle Comercio, Punto Fijo 4102",
+    "latitude": "11.4892",
+    "longitude": "-69.3552",
+    "state": "Falcón",
+    "municipality": "Carirubana",
+    "id": "3aa334b8256c"
+  },
+  {
+    "name": "Hospital Dr. José García",
+    "type": "Hospital General",
+    "address": "Calle Bolívar, Coro 4101",
+    "latitude": "11.4050",
+    "longitude": "-69.6679",
+    "state": "Falcón",
+    "municipality": "Miranda",
+    "id": "5db7fedf8831"
+  },
+  {
+    "name": "Hospital Dr. Miguel Hernández",
+    "type": "Hospital General",
+    "address": "Av. 5, Guanare 3350",
+    "latitude": "9.0444",
+    "longitude": "-69.7444",
+    "state": "Portuguesa",
+    "municipality": "Guanare",
+    "id": "5725a83e694e"
+  },
+  {
+    "name": "Ambulatorio Dr. Rafael Rangel",
+    "type": "Ambulatorio",
+    "address": "Av. Principal de Guarenas, Sector Centro, Guarenas 1220",
+    "latitude": "10.4738",
+    "longitude": "-66.6125",
+    "state": "Miranda",
+    "municipality": "Plaza",
+    "id": "8db957f80a11"
+  },
+  {
+    "name": "CDI Guatire",
+    "type": "CDI",
+    "address": "Av. Intercomunal Guarenas-Guatire, Sector El Rodeo, Guatire 1221",
+    "latitude": "10.4740",
+    "longitude": "-66.5370",
+    "state": "Miranda",
+    "municipality": "Zamora",
+    "id": "80418c7708c5"
+  },
+  {
+    "name": "Hospital Dr. Domingo Guzmán Lander",
+    "type": "Hospital General",
+    "address": "Av. Principal de Guatire, Sector Centro, Guatire 1221",
+    "latitude": "10.4755",
+    "longitude": "-66.5368",
+    "state": "Miranda",
+    "municipality": "Zamora",
+    "id": "a1ca55df5e34"
+  },
+  {
+    "name": "Ambulatorio Santa Cruz del Este",
+    "type": "Ambulatorio",
+    "address": "Calle La Paz, Santa Cruz del Este, Guarenas 1220",
+    "latitude": "10.4620",
+    "longitude": "-66.6180",
+    "state": "Miranda",
+    "municipality": "Plaza",
+    "id": "8ea4b1245903"
+  },
+  {
+    "name": "Hospital General de Guatire",
+    "type": "Hospital General",
+    "address": "Calle Principal de Guatire, Sector El Lago, Guatire 1221",
+    "latitude": "10.4705",
+    "longitude": "-66.5350",
+    "state": "Miranda",
+    "municipality": "Zamora",
+    "id": "f49b7f226599"
+  },
+  {
+    "name": "Hospital Universitario de Carabobo",
+    "type": "Hospital Universitario",
+    "address": "Av. Bolívar, Naguanagua 2005",
+    "latitude": "10.2670",
+    "longitude": "-68.0180",
+    "state": "Carabobo",
+    "municipality": "Naguanagua",
+    "id": "f52359b66f0e"
+  },
+  {
+    "name": "Clínica La Viña",
+    "type": "Clínica Privada",
+    "address": "Av. La Viña, Valencia 2005",
+    "latitude": "10.1740",
+    "longitude": "-68.0200",
+    "state": "Carabobo",
+    "municipality": "Valencia",
+    "id": "1c19e7b61c08"
+  },
+  {
+    "name": "Hospital de Especialidades Pediátricas",
+    "type": "Hospital Pediátrico",
+    "address": "Av. Gólgota, Zona Rental, Maracaibo 4003",
+    "latitude": "10.6360",
+    "longitude": "-71.6480",
+    "state": "Zulia",
+    "municipality": "Maracaibo",
+    "id": "6ba6be214acb"
+  },
+  {
+    "name": "Ambulatorio La Fraternidad",
+    "type": "Ambulatorio",
+    "address": "Sector La Fraternidad, Av. 2, Los Teques 1201",
+    "latitude": "10.3460",
+    "longitude": "-67.0400",
+    "state": "Miranda",
+    "municipality": "Guaicaipuro",
+    "id": "6125e12fb61d"
+  },
+  {
+    "name": "Hospital Dr. Víctorino Santaella",
+    "type": "Hospital General",
+    "address": "Av. Bolívar, Los Teques 1201",
+    "latitude": "10.3440",
+    "longitude": "-67.0400",
+    "state": "Miranda",
+    "municipality": "Guaicaipuro",
+    "id": "98f0f08f28e6"
+  }
+]

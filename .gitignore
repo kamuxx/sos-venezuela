@@ -5,3 +5,9 @@
 # React Router
 /.react-router/
 /build/
+
+# AI agent context
+/.context/
+/.atl/
+/.opencode/
+/graphify-out/

@@ -1,15 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&family=Material+Icons&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-surface: #faf8ff;
+  --color-surface-dim: #dad9e3;
+  --color-surface-bright: #faf8ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f2fc;
+  --color-surface-container: #eeedf6;
+  --color-surface-container-high: #e8e7f1;
+  --color-surface-container-highest: #e2e1eb;
+  --color-on-surface: #1a1b22;
+  --color-on-surface-variant: #444653;
+  --color-inverse-surface: #2f3037;
+  --color-inverse-on-surface: #f1f0f9;
+  --color-primary: #0033a0;
+  --color-primary-container: #0033a0;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #8ea6ff;
+  --color-inverse-primary: #b6c4ff;
+  --color-secondary: #ffcc00;
+  --color-secondary-container: #fecb00;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #6e5700;
+  --color-tertiary: #e00000;
+  --color-tertiary-container: #840100;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #ff8876;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+  --color-outline: #747684;
+  --color-outline-variant: #c4c5d5;
+  --color-success: #28a745;
+  --color-info: #17a2b8;
+  --color-background: #faf8ff;
+  --color-on-background: #1a1b22;
+  --color-surface-tint: #3456c1;
+  --color-surface-variant: #e2e1eb;
+  --font-heading: Inter, sans-serif;
+  --font-body: Source Sans 3, sans-serif;
+
+  /* Custom Centro de Acopio palette */
+  --color-ash-950: #0a0806;
+  --color-ash-900: #12100c;
+  --color-ash-800: #221e16;
+  --color-ash-700: #2e2820;
+  --color-ash-600: #3d352a;
+  --color-ash-500: #5a4f3e;
+  --color-ember-700: #8b2500;
+  --color-ember-600: #b33a00;
+  --color-ember-500: #d4520a;
+  --color-ember-400: #e87420;
+  --color-ember-300: #f09838;
+  --color-ember-200: #f4b86a;
+  --color-ember-100: #fad4a0;
+  --color-ember-50: #fef0e0;
+  --color-blood-700: #6b0f0f;
+  --color-blood-600: #8b1a1a;
+  --color-blood-500: #a52222;
+  --color-blood-400: #c43333;
+  --color-blood-300: #d94f4f;
+  --color-blood-200: #e88080;
+  --color-blood-100: #f0b0b0;
+  --color-dust-600: #6b5a42;
+  --color-dust-500: #8a7558;
+  --color-dust-400: #a99272;
+  --color-dust-300: #c4ad8e;
+  --color-dust-200: #dcc8ac;
+  --color-dust-100: #ede3d4;
+  --color-dust-50: #f8f3eb;
 }
 
-html,
-body {
-  @apply bg-white dark:bg-gray-950;
-
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
-}
